@@ -44,15 +44,14 @@ The goal is to provide a modular, extensible platform for experimentation in UAV
 
 ## Repository Structure
 
-├── Drone_programm.ino # Main firmware sketch for the drone
-├── Ground_station.ino # Sketch for the ground station / base station
-├── docs/ # (optional) Additional documentation, diagrams
-├── schematics/ # (optional) Wiring diagrams or PCB layouts
-├── README.md # This file
-└── LICENSE # License file (e.g., MIT)
-
-
-> Note: If you add directories (e.g. `lib/`, `scripts/`, `data/`), update this section accordingly.
+```
+├── Drone_programm.ino          # Main firmware sketch for the drone
+├── Ground_station.ino          # Sketch for the ground station / base station
+├── docs/                        # (optional) Additional documentation, diagrams
+├── schematics/                  # (optional) Wiring diagrams or PCB layouts
+├── README.md                    # This file
+└── LICENSE                      # License file (MIT)
+```
 
 ## Hardware Requirements
 
@@ -64,10 +63,8 @@ The goal is to provide a modular, extensible platform for experimentation in UAV
 | ESCs & Motors           | Brushless motor + Electronic Speed Controller |
 | Propellers              | Matched to motor / frame size           |
 | Power Supply / Battery   | LiPo pack or other appropriate source  |
-| Radio / Telemetry Module | e.g. 433 MHz, 2.4 GHz, LoRa, etc.     |
+| Radio / Telemetry Module | e.g. 433 MHz, 2.4 GHz, LoRa, etc.     |
 | Ground Station Hardware | E.g. PC, display, radio gateway module  |
-
-> Make sure voltage levels, connectors, and communication protocols are compatible.
 
 ## Software Requirements
 
@@ -75,8 +72,6 @@ The goal is to provide a modular, extensible platform for experimentation in UAV
 - Required libraries (IMU library, sensor drivers, etc.)  
 - Serial / telemetry communication library  
 - (Optional) Processing / Python / GUI software on ground station side  
-
-You may need to install additional libraries via Arduino Library Manager or manually.
 
 ## Wiring / Connections
 
@@ -86,9 +81,7 @@ Provide a wiring diagram or textual explanation here. Example:
 - Barometer → I²C or SPI  
 - ESCs → PWM pins  
 - Radio / Telemetry → UART / Serial  
-- Power rails (5 V, 3.3 V, ground)  
-
-> If you have schematics or Fritzing diagrams, put them under `schematics/` and link them here.
+- Power rails (5 V, 3.3 V, ground)  
 
 ## Usage
 
@@ -140,8 +133,6 @@ Contributions, issue reports, and feature requests are welcome! Steps:
 2. Create a new branch (e.g. `feature/new-sensor`)  
 3. Commit changes & test thoroughly  
 4. Submit a pull request with description of your changes  
-
-Please adhere to any coding style / documentation conventions you adopt.
 
 ## License
 
