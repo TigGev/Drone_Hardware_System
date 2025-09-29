@@ -1,5 +1,11 @@
 # Drone Hardware System
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/TigGev/Drone_Hardware_System/blob/main/LICENSE)
+[![C++](https://img.shields.io/badge/language-C%2B%2B-blue.svg)](https://github.com/TigGev/Drone_Hardware_System)
+[![GitHub stars](https://img.shields.io/github/stars/TigGev/Drone_Hardware_System.svg?style=social)](https://github.com/TigGev/Drone_Hardware_System/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/TigGev/Drone_Hardware_System.svg?style=social)](https://github.com/TigGev/Drone_Hardware_System/network)
+[![Project Status](https://img.shields.io/badge/status-active-brightgreen.svg)](https://github.com/TigGev/Drone_Hardware_System)
+[![Arduino](https://img.shields.io/badge/platform-Arduino-orange.svg)](https://www.arduino.cc/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)  
 [![C++](https://img.shields.io/badge/language-C++-brightgreen.svg)](https://isocpp.org/)
 
